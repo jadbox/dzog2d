@@ -47,7 +47,7 @@ impl CohesiveBody {
             }
         }
 
-        let full_cleave = hit_existing_crack || energy >= 1.75 || self.mean_cohesion() < 0.78;
+        let full_cleave = hit_existing_crack || energy >= 1.8 || self.mean_cohesion() < 0.78;
 
         // 1. Carve impact spall crater around (lx, ly)
         let crater_r = if full_cleave { 2.4 } else { 1.8 };
